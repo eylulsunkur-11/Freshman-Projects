@@ -1,0 +1,4 @@
+C:\Users\eylls\source\repos\kiera_game\kiera_game\obj\Debug\net8.0\kiera_game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\eylls\source\repos\kiera_game\kiera_game\obj\Debug\net8.0\kiera_game.AssemblyInfoInputs.cache
+C:\Users\eylls\source\repos\kiera_game\kiera_game\obj\Debug\net8.0\kiera_game.AssemblyInfo.cs
+C:\Users\eylls\source\repos\kiera_game\kiera_game\obj\Debug\net8.0\kiera_game.csproj.CoreCompileInputs.cache
