@@ -1,0 +1,14 @@
+C:\Users\eylls\source\repos\Grogi\Grogi\bin\Debug\net8.0\Grogi.exe
+C:\Users\eylls\source\repos\Grogi\Grogi\bin\Debug\net8.0\Grogi.deps.json
+C:\Users\eylls\source\repos\Grogi\Grogi\bin\Debug\net8.0\Grogi.runtimeconfig.json
+C:\Users\eylls\source\repos\Grogi\Grogi\bin\Debug\net8.0\Grogi.dll
+C:\Users\eylls\source\repos\Grogi\Grogi\bin\Debug\net8.0\Grogi.pdb
+C:\Users\eylls\source\repos\Grogi\Grogi\obj\Debug\net8.0\Grogi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\eylls\source\repos\Grogi\Grogi\obj\Debug\net8.0\Grogi.AssemblyInfoInputs.cache
+C:\Users\eylls\source\repos\Grogi\Grogi\obj\Debug\net8.0\Grogi.AssemblyInfo.cs
+C:\Users\eylls\source\repos\Grogi\Grogi\obj\Debug\net8.0\Grogi.csproj.CoreCompileInputs.cache
+C:\Users\eylls\source\repos\Grogi\Grogi\obj\Debug\net8.0\Grogi.dll
+C:\Users\eylls\source\repos\Grogi\Grogi\obj\Debug\net8.0\refint\Grogi.dll
+C:\Users\eylls\source\repos\Grogi\Grogi\obj\Debug\net8.0\Grogi.pdb
+C:\Users\eylls\source\repos\Grogi\Grogi\obj\Debug\net8.0\Grogi.genruntimeconfig.cache
+C:\Users\eylls\source\repos\Grogi\Grogi\obj\Debug\net8.0\ref\Grogi.dll
